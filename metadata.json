@@ -1,0 +1,5 @@
+{
+  "name": "Electrical Machines Course Assistant",
+  "description": "An interactive learning aid for an electrical machines course. It provides AI-generated explanations and quizzes on various topics to assist instructors and students.",
+  "requestFramePermissions": []
+}
